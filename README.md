@@ -27,7 +27,7 @@ network configurations.
 ## Installation
 
 ``` bash
-git clone https://github.com/yourusername/qr-generator.git
+git clone https://github.com/User-E7v/qr-generator.git
 cd qr-generator
 pip install qrcode[pil]
 ```
